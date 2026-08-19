@@ -1,0 +1,420 @@
+{
+  "version": 9,
+  "updatedAt": "2026-08-03T12:44:09.976Z",
+  "findings": [
+    {
+      "id": "0a03a6a7-1565-4277-a6b9-c637932159f2",
+      "referenceId": "55922f38-20fa-49cf-9310-d68d379e212a",
+      "category": "contact-duration",
+      "evidence": "Local tracker, 497 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0,
+        "unit": "milliseconds"
+      },
+      "inference": "Durasi kedekatan dua fighter yang terukur dari bounding box.",
+      "confidence": 0.78,
+      "parameterPath": "postBodyCollisionSteeringLockSeconds",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T03:53:12.213Z"
+    },
+    {
+      "id": "bcf3b1b8-978c-46c0-a5a7-e6339176bcce",
+      "referenceId": "55922f38-20fa-49cf-9310-d68d379e212a",
+      "category": "knockback-distance",
+      "evidence": "Local tracker, 497 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0,
+        "unit": "arena-widths"
+      },
+      "inference": "Akumulasi pemisahan setelah kontak sebagai proksi knockback.",
+      "confidence": 0.78,
+      "parameterPath": "postHitAttackerRecoil",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T03:53:12.213Z"
+    },
+    {
+      "id": "8d4299bd-168b-4800-ba37-0978082c4ef7",
+      "referenceId": "55922f38-20fa-49cf-9310-d68d379e212a",
+      "category": "wall-bounce-distance",
+      "evidence": "Local tracker, 497 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0,
+        "unit": "arena-widths"
+      },
+      "inference": "Gerak yang terukur saat fighter berada dekat dinding.",
+      "confidence": 0.78,
+      "parameterPath": "wallRestitution",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T03:53:12.213Z"
+    },
+    {
+      "id": "cf76d977-1733-423e-98a6-fa5c0db1411f",
+      "referenceId": "55922f38-20fa-49cf-9310-d68d379e212a",
+      "category": "average-fighter-separation",
+      "evidence": "Local tracker, 497 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0.5361430529249857,
+        "unit": "arena-widths"
+      },
+      "inference": "Jarak pusat rata-rata antara fighter.",
+      "confidence": 0.78,
+      "parameterPath": "minExtraSeparation",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T03:53:12.213Z"
+    },
+    {
+      "id": "4f2ece7d-6c89-46dd-8893-0733b6997149",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "contact-duration",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 11852.142296998652,
+        "unit": "milliseconds"
+      },
+      "inference": "Durasi kedekatan dua fighter yang terukur dari bounding box.",
+      "confidence": 0.78,
+      "parameterPath": "postBodyCollisionSteeringLockSeconds",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "0309cfff-ee09-44c1-9c85-05f11d5a80b8",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "knockback-distance",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 8.691958022539364,
+        "unit": "arena-widths"
+      },
+      "inference": "Akumulasi pemisahan setelah kontak sebagai proksi knockback.",
+      "confidence": 0.78,
+      "parameterPath": "postHitAttackerRecoil",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "756a8494-3fab-4863-ac22-8d61424c44f0",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "wall-bounce-distance",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 1.83469107846775,
+        "unit": "arena-widths"
+      },
+      "inference": "Gerak yang terukur saat fighter berada dekat dinding.",
+      "confidence": 0.78,
+      "parameterPath": "wallRestitution",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "1c544167-7807-410b-bf3a-f258c500c46d",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "average-fighter-separation",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0.48868946496062565,
+        "unit": "arena-widths"
+      },
+      "inference": "Jarak pusat rata-rata antara fighter.",
+      "confidence": 0.78,
+      "parameterPath": "minExtraSeparation",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "9d152d4e-d215-4f40-a80b-f6e8f0bd115b",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "detected-contact-events",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 22,
+        "unit": "events"
+      },
+      "inference": "Kandidat transisi masuk/keluar kontak visual yang ditemukan otomatis.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "6b784d2d-25ec-4875-a627-6d1f5b86e3fc",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "projectile-like-motion",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 38,
+        "unit": "detections"
+      },
+      "inference": "Objek kecil berkecepatan residual tinggi; statusnya inferred sampai direview.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "b39cdb1c-aeb1-4f07-a6de-886023fc5090",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "scene-change-rate",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0,
+        "unit": "changes-per-second"
+      },
+      "inference": "Laju perubahan visual global sebagai petunjuk pacing dan editing.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "e4c25ab9-1909-4989-9ebe-16491c94c665",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "category": "camera-motion-score",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0.03285954083547687,
+        "unit": "optical-flow-pixels"
+      },
+      "inference": "Median gerak global frame yang dapat mengganggu atau menjelaskan tracking.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "8952ab94-2922-43f0-9413-edfbcc33d4e6",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "contact-duration",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 11852.142296998652,
+        "unit": "milliseconds"
+      },
+      "inference": "Durasi kedekatan dua fighter yang terukur dari bounding box.",
+      "confidence": 0.78,
+      "parameterPath": "postBodyCollisionSteeringLockSeconds",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "91c23d89-8c41-47ca-abeb-bc4b283e8e78",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "knockback-distance",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 8.691958022539364,
+        "unit": "arena-widths"
+      },
+      "inference": "Akumulasi pemisahan setelah kontak sebagai proksi knockback.",
+      "confidence": 0.78,
+      "parameterPath": "postHitAttackerRecoil",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "4193b323-e1a5-4a2e-b207-7521641e8afc",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "wall-bounce-distance",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 1.83469107846775,
+        "unit": "arena-widths"
+      },
+      "inference": "Gerak yang terukur saat fighter berada dekat dinding.",
+      "confidence": 0.78,
+      "parameterPath": "wallRestitution",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "92948408-d367-4a77-ac8e-83610ae0ca59",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "average-fighter-separation",
+      "evidence": "Local tracker, 117 paired frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0.48868946496062565,
+        "unit": "arena-widths"
+      },
+      "inference": "Jarak pusat rata-rata antara fighter.",
+      "confidence": 0.78,
+      "parameterPath": "minExtraSeparation",
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "048f04b2-8dab-483d-a5d1-b32951a4327c",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "detected-contact-events",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 22,
+        "unit": "events"
+      },
+      "inference": "Kandidat transisi masuk/keluar kontak visual yang ditemukan otomatis.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "44497930-7eaf-41cd-9942-0175c4db896a",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "projectile-like-motion",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 38,
+        "unit": "detections"
+      },
+      "inference": "Objek kecil berkecepatan residual tinggi; statusnya inferred sampai direview.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "b580ef49-0bad-43a9-b075-426cafbd80f5",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "scene-change-rate",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0,
+        "unit": "changes-per-second"
+      },
+      "inference": "Laju perubahan visual global sebagai petunjuk pacing dan editing.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    },
+    {
+      "id": "3d6d6170-6970-42c2-9798-fda7ff2ff5b4",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "category": "camera-motion-score",
+      "evidence": "Automatic local OpenCV analysis; 117 sampled frames",
+      "timestampMs": 0,
+      "measurement": {
+        "value": 0.03285954083547687,
+        "unit": "optical-flow-pixels"
+      },
+      "inference": "Median gerak global frame yang dapat mengganggu atau menjelaskan tracking.",
+      "confidence": 0.8120976148115508,
+      "reviewStatus": "needs-review",
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    }
+  ],
+  "iterations": [
+    {
+      "id": "d6a2ab83-43af-4569-9a2b-e5e2cbf69c81",
+      "referenceId": "55922f38-20fa-49cf-9310-d68d379e212a",
+      "label": "Local analysis v2",
+      "measurements": {
+        "contactDurationMs": 0,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.5361430529249857
+      },
+      "createdAt": "2026-08-03T03:53:12.231Z"
+    },
+    {
+      "id": "9114b44a-6d49-4e3c-b42f-1ac38dce46c0",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Local analysis v3",
+      "measurements": {
+        "contactDurationMs": 22759.67776431168,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.18155598137621679
+      },
+      "createdAt": "2026-08-03T11:25:42.811Z"
+    },
+    {
+      "id": "62486f84-c5f1-465b-a030-f54feaeb2268",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Local analysis v4",
+      "measurements": {
+        "contactDurationMs": 22759.67776431168,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.18155598137621679
+      },
+      "createdAt": "2026-08-03T11:25:48.989Z"
+    },
+    {
+      "id": "c09ab431-f167-4c19-be57-771d71dcb300",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Local analysis v5",
+      "measurements": {
+        "contactDurationMs": 22759.67776431168,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.18155598137621679
+      },
+      "createdAt": "2026-08-03T11:26:01.420Z"
+    },
+    {
+      "id": "1f8e052c-fa3f-4d08-b7ba-50f6ff4473e6",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Local analysis v6",
+      "measurements": {
+        "contactDurationMs": 32027.51835745348,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.10755207810601287
+      },
+      "createdAt": "2026-08-03T11:26:15.052Z"
+    },
+    {
+      "id": "af054144-58f0-4fd9-a499-65a59f317953",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Local analysis v7",
+      "measurements": {
+        "contactDurationMs": 24844.94189776859,
+        "knockbackDistance": 0,
+        "wallBounceDistance": 0,
+        "averageFighterSeparation": 0.11320562561536625
+      },
+      "createdAt": "2026-08-03T11:28:09.255Z"
+    },
+    {
+      "id": "a6f3cd09-b386-45aa-9cee-27f3f8be01d0",
+      "referenceId": "77fbebe3-3590-403e-bec1-f2e7d3f95851",
+      "label": "Automatic local analysis v8",
+      "measurements": {
+        "contactDurationMs": 11852.142296998652,
+        "knockbackDistance": 8.691958022539364,
+        "wallBounceDistance": 1.83469107846775,
+        "averageFighterSeparation": 0.48868946496062565,
+        "contactEvents": 22,
+        "projectileCandidates": 38
+      },
+      "createdAt": "2026-08-03T12:03:53.404Z"
+    },
+    {
+      "id": "40f248fd-0d0d-4651-a2e5-ca929cbe9b04",
+      "referenceId": "c2e1934b-2069-4e6e-87ce-5bc05b9350f3",
+      "label": "Automatic local analysis v9",
+      "measurements": {
+        "contactDurationMs": 11852.142296998652,
+        "knockbackDistance": 8.691958022539364,
+        "wallBounceDistance": 1.83469107846775,
+        "averageFighterSeparation": 0.48868946496062565,
+        "contactEvents": 22,
+        "projectileCandidates": 38
+      },
+      "createdAt": "2026-08-03T12:44:09.976Z"
+    }
+  ]
+}

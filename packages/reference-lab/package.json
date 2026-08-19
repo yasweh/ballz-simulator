@@ -1,0 +1,15 @@
+{
+  "name": "@republic-rumble/reference-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@republic-rumble/reference-schema": "workspace:*",
+    "@republic-rumble/sim": "workspace:*",
+    "@google/genai": "^2.15.0",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": { "@types/node": "^24.1.0", "tsx": "^4.20.3" },
+  "scripts": { "reference": "tsx src/cli.ts" }
+}

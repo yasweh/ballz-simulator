@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "sampleRate": 44100,
+  "generated": true,
+  "families": {
+    "attack-windup": [
+      "sfx/generated/attack-windup-1.wav",
+      "sfx/generated/attack-windup-2.wav"
+    ],
+    "wall-bounce": [
+      "sfx/generated/wall-bounce-1.wav",
+      "sfx/generated/wall-bounce-2.wav"
+    ],
+    "fighter-collision": [
+      "sfx/generated/fighter-collision-1.wav",
+      "sfx/generated/fighter-collision-2.wav"
+    ],
+    "projectile-wall-ricochet": [
+      "sfx/generated/projectile-wall-ricochet-1.wav",
+      "sfx/generated/projectile-wall-ricochet-2.wav"
+    ],
+    "light-impact": [
+      "sfx/generated/light-impact-1.wav",
+      "sfx/generated/light-impact-2.wav"
+    ],
+    "heavy-impact": [
+      "sfx/generated/heavy-impact-1.wav"
+    ],
+    "light-projectile-launch": [
+      "sfx/generated/light-projectile-launch-1.wav",
+      "sfx/generated/light-projectile-launch-2.wav"
+    ],
+    "heavy-projectile-launch": [
+      "sfx/generated/heavy-projectile-launch-1.wav"
+    ],
+    "victory": [
+      "sfx/generated/victory-1.wav"
+    ],
+    "defeat": [
+      "sfx/generated/defeat-1.wav"
+    ],
+    "match-start": [
+      "sfx/generated/match-start-1.wav"
+    ],
+    "round-sting": [
+      "sfx/generated/round-sting-1.wav"
+    ],
+    "mine-arm": [
+      "sfx/generated/mine-arm-1.wav"
+    ],
+    "boomerang-return": [
+      "sfx/generated/boomerang-return-1.wav"
+    ],
+    "orbit-hum": [
+      "sfx/generated/orbit-hum-1.wav"
+    ],
+    "shockwave-burst": [
+      "sfx/generated/shockwave-burst-1.wav"
+    ],
+    "charge-impact": [
+      "sfx/generated/charge-impact-1.wav"
+    ],
+    "homing-lock": [
+      "sfx/generated/homing-lock-1.wav"
+    ],
+    "paper-flutter": [
+      "sfx/generated/paper-flutter-1.wav"
+    ],
+    "file-impact": [
+      "sfx/generated/file-impact-1.wav"
+    ],
+    "coal-impact": [
+      "sfx/generated/coal-impact-1.wav"
+    ],
+    "fuel-splash": [
+      "sfx/generated/fuel-splash-1.wav"
+    ],
+    "speech-bubble-pop": [
+      "sfx/generated/speech-bubble-pop-1.wav"
+    ],
+    "gavel-slam": [
+      "sfx/generated/gavel-slam-1.wav"
+    ],
+    "vehicle-approach": [
+      "sfx/generated/vehicle-approach-1.wav"
+    ],
+    "vehicle-impact": [
+      "sfx/generated/vehicle-impact-1.wav"
+    ],
+    "earth-wall": [
+      "sfx/generated/earth-wall-1.wav"
+    ],
+    "water-wave": [
+      "sfx/generated/water-wave-1.wav"
+    ],
+    "wind-gust": [
+      "sfx/generated/wind-gust-1.wav"
+    ],
+    "fire-explosion": [
+      "sfx/generated/fire-explosion-1.wav"
+    ],
+    "burning": [
+      "sfx/generated/burning-1.wav"
+    ],
+    "status-applied": [
+      "sfx/generated/status-applied-1.wav"
+    ],
+    "shield-hit": [
+      "sfx/generated/shield-hit-1.wav"
+    ],
+    "crate-drop": [
+      "sfx/generated/crate-drop-1.wav"
+    ]
+  },
+  "signatures": {
+    "supply-volley-signature": "sfx/generated/supply-volley-signature.wav",
+    "coordination-ring-signature": "sfx/generated/coordination-ring-signature.wav",
+    "blusukan-strike-signature": "sfx/generated/blusukan-strike-signature.wav",
+    "case-file-barrage-signature": "sfx/generated/case-file-barrage-signature.wav",
+    "coal-conveyor-signature": "sfx/generated/coal-conveyor-signature.wav",
+    "fuel-spill-signature": "sfx/generated/fuel-spill-signature.wav",
+    "soundbite-fan-signature": "sfx/generated/soundbite-fan-signature.wav",
+    "returned-convoy-signature": "sfx/generated/returned-convoy-signature.wav",
+    "assessment-boomerang-signature": "sfx/generated/assessment-boomerang-signature.wav",
+    "objection-rings-signature": "sfx/generated/objection-rings-signature.wav",
+    "gavel-shockwave-signature": "sfx/generated/gavel-shockwave-signature.wav",
+    "plenary-pulse-signature": "sfx/generated/plenary-pulse-signature.wav",
+    "banteng-charge-signature": "sfx/generated/banteng-charge-signature.wav",
+    "cone-minefield-signature": "sfx/generated/cone-minefield-signature.wav",
+    "shield-orbit-signature": "sfx/generated/shield-orbit-signature.wav"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "republic-rumble-studio",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.25.0",
+  "scripts": {
+    "build": "pnpm typecheck && pnpm --filter @republic-rumble/studio build",
+    "assets:generate-sfx": "tsx scripts/generate-placeholder-sfx.ts",
+    "balance:report": "tsx scripts/run-balance-report.ts",
+    "docs:characters": "tsx scripts/generate-character-doc.ts",
+    "clean": "tsc -b --clean",
+    "lint": "eslint .",
+    "postinstall": "node scripts/patch-rapier-init.mjs",
+    "sim:single": "pnpm --filter @republic-rumble/sim sim:single",
+    "sim:batch": "pnpm --filter @republic-rumble/sim sim:batch",
+    "reference:import": "pnpm --filter @republic-rumble/reference-lab reference -- import",
+    "reference:prepare": "pnpm --filter @republic-rumble/reference-lab reference -- prepare",
+    "reference:clip": "pnpm --filter @republic-rumble/reference-lab reference -- clip",
+    "reference:frames": "pnpm --filter @republic-rumble/reference-lab reference -- frames",
+    "reference:analyze": "pnpm --filter @republic-rumble/reference-lab reference -- analyze",
+    "reference:compare": "pnpm --filter @republic-rumble/reference-lab reference -- compare",
+    "video:render": "pnpm --filter @republic-rumble/renderer render",
+    "studio": "pnpm --filter @republic-rumble/studio dev",
+    "studio:start": "pnpm --filter @republic-rumble/studio start",
+    "test": "vitest run",
+    "typecheck": "tsc -b --pretty false && pnpm --filter @republic-rumble/studio typecheck && pnpm --filter @republic-rumble/renderer typecheck"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@types/node": "^24.1.0",
+    "eslint": "^9.32.0",
+    "jsdom": "^26.1.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.38.0",
+    "vitest": "^3.2.4"
+  }
+}

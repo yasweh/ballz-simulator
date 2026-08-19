@@ -1,0 +1,27 @@
+{
+  "name": "@republic-rumble/renderer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "tsx src/render-replay.ts",
+    "typecheck": "tsc --noEmit --pretty false"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.504",
+    "@remotion/media": "4.0.504",
+    "@remotion/renderer": "4.0.504",
+    "@republic-rumble/content": "workspace:*",
+    "@republic-rumble/sim": "workspace:*",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "remotion": "4.0.504",
+    "zod": "^4.0.14"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

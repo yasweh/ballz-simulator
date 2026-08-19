@@ -1,0 +1,31 @@
+{
+  "name": "@republic-rumble/studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "concurrently -k -n API,WEB -c magenta,cyan \"tsx watch src/server.ts --api-only\" \"vite --force --host 127.0.0.1\"",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit --pretty false"
+  },
+  "dependencies": {
+    "@republic-rumble/content": "workspace:*",
+    "@republic-rumble/reference-lab": "workspace:*",
+    "@republic-rumble/reference-schema": "workspace:*",
+    "@republic-rumble/sim": "workspace:*",
+    "pixi.js": "^8.12.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.2.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vite": "^7.1.0"
+  }
+}
